@@ -15,6 +15,10 @@ const emojiMap = {
   france: "🇫🇷",
   germany: "🇩🇪",
   nigeria: "🇳🇬",
+  portugal: "🇵🇹",
+  japan: "🇯🇵",
+  spain: "🇪🇸",
+  greece: "🇬🇷",
 };
 
 export default function Home() {
